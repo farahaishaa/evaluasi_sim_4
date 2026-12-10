@@ -63,7 +63,7 @@ hr.divider-light { background-color: var(--mint); }
 
 /* ---- Jumbotron: foto latar sendiri (img/jumbotron-bg.jpg) ---- */
 header.masthead {
-  background: linear-gradient(rgba(212,198,121,.498), rgba(116,106,64,.78)), url("../img/jumbotron-bg.jpg");
+  background: linear-gradient(rgba(212,198,121,.498), rgba(116,106,64,.78)), url("../assets/img/jumbotron-bg.jpg");
   background-color: var(--green);
   background-position: center;
   background-repeat: no-repeat;
