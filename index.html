@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="id">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+        <meta name="description" content="Roti Pagi - toko roti dan kue. Lihat produk, pesan kue custom, pesan online, dan paket hampers." />
+        <meta name="author" content="Roti Pagi" />
+        <title>Roti Pagi - Toko Roti &amp; Kue</title>
+        <!-- Favicon-->
+        <link rel="icon" type="image/x-icon" href="assets/favicon.ico" />
+        <!-- Bootstrap Icons-->
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.5.0/font/bootstrap-icons.css" rel="stylesheet" />
+        <!-- Google fonts: Poppins (teks) dan Fraunces (judul)-->
+        <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,600;9..144,800&display=swap" rel="stylesheet" />
+        <!-- SimpleLightbox plugin CSS-->
+        <link href="https://cdnjs.cloudflare.com/ajax/libs/SimpleLightbox/2.1.0/simpleLightbox.min.css" rel="stylesheet" />
+        <!-- Core theme CSS bawaan template Creative (includes Bootstrap) - jangan diubah-->
+        <link href="css/styles.css" rel="stylesheet" />
+        <!-- Kustomisasi Roti Pagi (warna pink-hijau, font, dll). Harus dimuat SETELAH styles.css-->
+        <link href="css/custom.css" rel="stylesheet" />
+    </head>
+    <body id="page-top">
+        <!-- Navigation-->
+        <nav class="navbar navbar-expand-lg navbar-light fixed-top py-3" id="mainNav">
+            <div class="container px-4 px-lg-5">
+                <a class="navbar-brand" href="#home">
+                    <img src="img/logo.png" alt="Logo Roti Pagi" class="logo-img" />
+                    <span>Roti Pagi</span>
+                </a>
+                <button class="navbar-toggler navbar-toggler-right" type="button" data-bs-toggle="collapse" data-bs-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Buka menu"><span class="navbar-toggler-icon"></span></button>
+                <div class="collapse navbar-collapse" id="navbarResponsive">
+                    <ul class="navbar-nav ms-auto my-2 my-lg-0">
+                        <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" id="layananDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">Layanan</a>
+                            <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="layananDropdown">
+                                <li><a class="dropdown-item" href="#kue-custom">Pemesanan Kue Custom</a></li>
+                                <li><a class="dropdown-item" href="#pemesanan-online">Pemesanan Online</a></li>
+                                <li><a class="dropdown-item" href="#hampers">Paket Hampers</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item"><a class="nav-link" href="#produk">Daftar Produk</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Masthead (jumbotron)-->
+        <header class="masthead" id="home">
+            <div class="container px-4 px-lg-5 h-100">
+                <div class="row gx-4 gx-lg-5 h-100 align-items-center justify-content-center text-center">
+                    <div class="col-lg-8 align-self-end">
+                        <h1 class="text-white font-weight-bold">Selamat Datang di Roti Pagi</h1>
+                        <hr class="divider divider-light" />
+                    </div>
+                    <div class="col-lg-8 align-self-baseline">
+                        <p class="text-white-75 mb-5">Roti dan kue yang dipanggang setiap pagi, dari satu dapur kecil untuk meja makan Anda.</p>
+                        <a class="btn btn-light btn-xl" href="#produk">Lihat Produk</a>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- Tentang Kami-->
+        <section class="page-section" id="tentang">
+            <div class="container px-4 px-lg-5">
+                <div class="row gx-4 gx-lg-5 justify-content-center">
+                    <div class="col-lg-8 text-center">
+                        <h2 class="mt-0">Tentang Kami</h2>
+                        <hr class="divider" />
+                        <p class="text-muted mb-5">Roti Pagi adalah toko roti dengan satu outlet, lima karyawan, dan sekitar 25 jenis produk. Semua informasi toko ada di halaman ini, dari menu, harga, jam buka, sampai cara memesan.</p>
+                    </div>
+                </div>
+                <div class="row gx-4 gx-lg-5 align-items-stretch">
+                    <div class="col-lg-6">
+                        <div class="row gy-4">
+                            <div class="col-md-6">
+                                <div class="info-card">
+                                    <i class="bi-shop"></i>
+                                    <h3 class="h5 mt-2">Beli di Tempat</h3>
+                                    <p class="mb-0">Datang langsung, pilih roti yang masih hangat dari etalase.</p>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="info-card">
+                                    <i class="bi-bicycle"></i>
+                                    <h3 class="h5 mt-2">Pesan Antar</h3>
+                                    <p class="mb-0">Pesan lewat website atau WhatsApp, kami antar ke alamat Anda.</p>
+                                </div>
+                            </div>
+                            <div class="col-12">
+                                <div class="info-card">
+                                    <i class="bi-clock"></i>
+                                    <h3 class="h5 mt-2">Jam Buka</h3>
+                                    <table class="hours">
+                                        <tr><td>Senin - Jumat</td><td><strong>06.00 - 20.00 WIB</strong></td></tr>
+                                        <tr><td>Sabtu - Minggu</td><td><strong>06.00 - 21.00 WIB</strong></td></tr>
+                                    </table>
+                                </div>
+                            </div>
+                            <div class="col-12">
+                                <div class="info-card">
+                                    <i class="bi-geo-alt"></i>
+                                    <h3 class="h5 mt-2">Lokasi Toko</h3>
+                                    <p class="mb-0">Sowol-ro, Yongsan District, Seoul, Korea Selatan</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-6 mt-4 mt-lg-0">
+                        <!-- Embed Google Maps: ganti nilai q= dengan alamat toko, atau tempel kode dari Google Maps > Bagikan > Sematkan peta-->
+                        <div class="map-wrap">
+                            <iframe title="Lokasi Roti Pagi di Google Maps" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+                                src="https://www.google.com/maps/embed?pb=!1m5!3m3!1m2!1s0x357ca2510322033d%3A0x622a8a7dad9f8adb!2sSowol-ro%2C%20Yongsan%20District%2C%20Seoul%2C%20Korea%20Selatan!5e1!3m2!1sid!2sid!4v1796801462908!5m2!1sid!2sid" allowfullscreen></iframe>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Pemesanan Kue Custom-->
+        <section class="page-section bg-mint" id="kue-custom">
+            <div class="container px-4 px-lg-5">
+                <div class="row gx-4 gx-lg-5 justify-content-center">
+                    <div class="col-lg-7">
+                        <div class="text-center">
+                            <h2 class="mt-0">Pemesanan Kue Custom</h2>
+                            <hr class="divider" />
+                            <p class="text-muted mb-5">Untuk kue ulang tahun, kue pernikahan, dan snack box. Pesan minimal 2 hari sebelum tanggal pengambilan.</p>
+                        </div>
+                        <form id="formCustom" class="form-card" novalidate>
+                            <input type="hidden" name="form_type" value="kue_custom" />
+                            <div class="mb-3">
+                                <label for="c-nama" class="form-label">Nama Lengkap</label>
+                                <input type="text" class="form-control" id="c-nama" name="nama" required />
+                                <div class="invalid-feedback">Isi nama lengkap Anda.</div>
+                            </div>
+                            <div class="mb-3">
+                                <label for="c-jenis" class="form-label">Jenis Kue</label>
+                                <select class="form-select" id="c-jenis" name="jenis_kue" required>
+                                    <option value="" selected disabled>Pilih jenis kue</option>
+                                    <option>Kue Ulang Tahun</option>
+                                    <option>Kue Pernikahan</option>
+                                    <option>Snack Box</option>
+                                </select>
+                                <div class="invalid-feedback">Pilih jenis kue.</div>
+                            </div>
+                            <div class="row">
+                                <div class="col-md-6 mb-3">
+                                    <label for="c-tanggal" class="form-label">Tanggal Pengambilan</label>
+                                    <input type="date" class="form-control" id="c-tanggal" name="tanggal_pengambilan" required />
+                                    <div class="invalid-feedback">Pilih tanggal pengambilan.</div>
+                                </div>
+                                <div class="col-md-6 mb-3">
+                                    <label for="c-jumlah" class="form-label">Jumlah Pesanan</label>
+                                    <input type="number" class="form-control" id="c-jumlah" name="jumlah" min="1" required />
+                                    <div class="invalid-feedback">Isi jumlah minimal 1.</div>
+                                </div>
+                            </div>
+                            <div class="mb-4">
+                                <label for="c-wa" class="form-label">Nomor WhatsApp</label>
+                                <input type="tel" class="form-control" id="c-wa" name="whatsapp" placeholder="08123456789" pattern="^(\+62|62|0)8[0-9]{8,12}$" required />
+                                <div class="invalid-feedback">Isi nomor WhatsApp yang valid, contoh 08123456789.</div>
+                            </div>
+                            <div class="d-grid"><button class="btn btn-primary btn-xl" type="submit">Kirim Pesanan Kue</button></div>
+                            <div class="form-status alert mt-3 mb-0" role="status"></div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Pemesanan Online-->
+        <section class="page-section" id="pemesanan-online">
+            <div class="container px-4 px-lg-5">
+                <div class="row gx-4 gx-lg-5 justify-content-center">
+                    <div class="col-lg-7">
+                        <div class="text-center">
+                            <h2 class="mt-0">Pemesanan Online</h2>
+                            <hr class="divider" />
+                            <p class="text-muted mb-5">Pesan roti harian tanpa antre. Kami konfirmasi lewat WhatsApp.</p>
+                        </div>
+                        <form id="formOnline" class="form-card" novalidate>
+                            <input type="hidden" name="form_type" value="pemesanan_online" />
+                            <div class="mb-3">
+                                <label for="o-nama" class="form-label">Nama Lengkap</label>
+                                <input type="text" class="form-control" id="o-nama" name="nama" required />
+                                <div class="invalid-feedback">Isi nama lengkap Anda.</div>
+                            </div>
+                            <div class="row">
+                                <div class="col-md-8 mb-3">
+                                    <label for="o-produk" class="form-label">Pilihan Produk</label>
+                                    <select class="form-select" id="o-produk" name="produk" required>
+                                        <option value="" selected disabled>Pilih produk</option>
+                                        <option>Roti Sobek Cokelat - Rp15.000</option>
+                                        <option>Croissant Butter - Rp18.000</option>
+                                        <option>Donat Gula - Rp6.000</option>
+                                        <option>Roti Tawar Gandum - Rp22.000</option>
+                                        <option>Burnt Cheesecake - Rp25.000</option>
+                                        <option>Cinnamon Roll - Rp14.000</option>
+                                        <option>Cheese Garlic Bread - Rp8.000</option>
+                                        <option>Chocolate Cake - Rp20.000</option>
+                                    </select>
+                                    <div class="invalid-feedback">Pilih produk.</div>
+                                </div>
+                                <div class="col-md-4 mb-3">
+                                    <label for="o-jumlah" class="form-label">Jumlah</label>
+                                    <input type="number" class="form-control" id="o-jumlah" name="jumlah" min="1" required />
+                                    <div class="invalid-feedback">Minimal 1.</div>
+                                </div>
+                            </div>
+                            <fieldset class="mb-3">
+                                <legend class="form-label fs-6 mb-2">Metode Pengambilan</legend>
+                                <div class="form-check form-check-inline">
+                                    <input class="form-check-input" type="radio" name="metode" id="o-ambil" value="Ambil di Toko" required />
+                                    <label class="form-check-label" for="o-ambil">Ambil di Toko</label>
+                                </div>
+                                <div class="form-check form-check-inline">
+                                    <input class="form-check-input" type="radio" name="metode" id="o-antar" value="Diantar" />
+                                    <label class="form-check-label" for="o-antar">Diantar</label>
+                                </div>
+                                <div class="text-danger small mt-1 d-none" id="metode-error">Pilih metode pengambilan.</div>
+                            </fieldset>
+                            <div class="mb-4">
+                                <label for="o-wa" class="form-label">Nomor WhatsApp</label>
+                                <input type="tel" class="form-control" id="o-wa" name="whatsapp" placeholder="08123456789" pattern="^(\+62|62|0)8[0-9]{8,12}$" required />
+                                <div class="invalid-feedback">Isi nomor WhatsApp yang valid, contoh 08123456789.</div>
+                            </div>
+                            <div class="d-grid"><button class="btn btn-primary btn-xl" type="submit">Kirim Pesanan</button></div>
+                            <div class="form-status alert mt-3 mb-0" role="status"></div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Paket Hampers-->
+        <section class="page-section bg-green" id="hampers">
+            <div class="container px-4 px-lg-5">
+                <h2 class="text-center text-white mt-0">Paket Hampers</h2>
+                <hr class="divider divider-light" />
+                <p class="text-center text-white-75 mb-5">Hadiah hangat untuk keluarga, teman, dan kolega.</p>
+                <div class="row gx-4 gx-lg-5 gy-4 justify-content-center">
+                    <div class="col-md-6 col-lg-4">
+                        <div class="hamper">
+                            <div class="hamper-photo"><img src="img/hampers-sarapan.jpg" alt="Hampers Sarapan" loading="lazy" /></div>
+                            <h3 class="h4">Hampers Sarapan</h3>
+                            <div class="price mb-3">Rp85.000</div>
+                            <ul>
+                                <li>2 Croissant Butter</li>
+                                <li>1 Chocolate Cake</li>
+                                <li>1 Selai Stroberi homemade (150 g)</li>
+                                <li>Kartu ucapan</li>
+                            </ul>
+                            <a class="btn btn-primary btn-xl mt-3" target="_blank" rel="noopener" href="https://wa.me/6281234567890?text=Halo%20Roti%20Pagi%2C%20saya%20ingin%20memesan%20Hampers%20Sarapan%20(Rp85.000)"><i class="bi-whatsapp me-1"></i> Hubungi via WhatsApp</a>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4">
+                        <div class="hamper featured">
+                            <div class="hamper-photo"><img src="img/hampers-keluarga.jpg" alt="Hampers Keluarga" loading="lazy" /></div>
+                            <h3 class="h4">Hampers Keluarga</h3>
+                            <div class="price mb-3">Rp150.000</div>
+                            <ul>
+                                <li>1 Burnt Cheesecake</li>
+                                <li>4 Donat Gula</li>
+                                <li>4 Cinnamon Roll</li>
+                                <li>1 Chocolate Cake</li>
+                                <li>Kotak hampers &amp; kartu ucapan</li>
+                            </ul>
+                            <a class="btn btn-primary btn-xl mt-3" target="_blank" rel="noopener" href="https://wa.me/6281234567890?text=Halo%20Roti%20Pagi%2C%20saya%20ingin%20memesan%20Hampers%20Keluarga%20(Rp150.000)"><i class="bi-whatsapp me-1"></i> Hubungi via WhatsApp</a>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4">
+                        <div class="hamper">
+                            <div class="hamper-photo"><img src="img/hampers-hari-raya.jpg" alt="Hampers Hari Raya" loading="lazy" /></div>
+                            <h3 class="h4">Hampers Hari Raya</h3>
+                            <div class="price mb-3">Rp225.000</div>
+                            <ul>
+                                <li>2 Burnt Cheesecake</li>
+                                <li>2 Chocolate Cake</li>
+                                <li>3 Cheese Garlic Bread</li>
+                                <li>3 Roti Sobek Coklat</li>
+                                <li>1 Roti Tawar Gandum</li>
+                                <li>Kotak premium &amp; kartu ucapan</li>
+                            </ul>
+                            <a class="btn btn-primary btn-xl mt-3" target="_blank" rel="noopener" href="https://wa.me/6281234567890?text=Halo%20Roti%20Pagi%2C%20saya%20ingin%20memesan%20Hampers%20Hari%20Raya%20(Rp225.000)"><i class="bi-whatsapp me-1"></i> Hubungi via WhatsApp</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Daftar Produk (grid portfolio bawaan template)-->
+        <section id="produk">
+            <div class="page-section pb-5">
+                <div class="container px-4 px-lg-5 text-center">
+                    <h2 class="mt-0">Daftar Produk</h2>
+                    <hr class="divider" />
+                    <p class="text-muted mb-0">Klik foto untuk memperbesar. Tanyakan menu lengkap kami di toko.</p>
+                </div>
+            </div>
+            <div id="portfolio">
+                <div class="container-fluid p-0">
+                    <div class="row g-0">
+                        <div class="col-lg-3 col-sm-6">
+                            <a class="portfolio-box" href="img/roti-coklat.jpg" title="Roti Sobek Cokelat: Rp15.000">
+                                <img class="img-fluid" src="img/roti-coklat.jpg" alt="Roti Sobek Cokelat" loading="lazy" />
+                                <div class="portfolio-box-caption">
+                                    <div class="project-name">Roti Sobek Cokelat</div>
+                                    <div class="project-price">Rp15.000</div>
+                                    <div class="product-note">Roti empuk berisi cokelat leleh.</div>
+                                </div>
+                            </a>
+                        </div>
+                        <div class="col-lg-3 col-sm-6">
+                            <a class="portfolio-box" href="img/croissant-butter.jpg" title="Croissant Butter: Rp18.000">
+                                <img class="img-fluid" src="img/croissant-butter.jpg" alt="Croissant Butter" loading="lazy" />
+                                <div class="portfolio-box-caption">
+                                    <div class="project-name">Croissant Butter</div>
+                                    <div class="project-price">Rp18.000</div>
+                                    <div class="product-note">Berlapis, renyah di luar, harum mentega.</div>
+                                </div>
+                            </a>
+                        </div>
+                        <div class="col-lg-3 col-sm-6">
+                            <a class="portfolio-box" href="img/donat-gula.jpg" title="Donat Gula: Rp6.000">
+                                <img class="img-fluid" src="img/donat-gula.jpg" alt="Donat Gula" loading="lazy" />
+                                <div class="portfolio-box-caption">
+                                    <div class="project-name">Donat Gula</div>
+                                    <div class="project-price">Rp6.000</div>
+                                    <div class="product-note">Donat klasik, lembut, taburan gula halus.</div>
+                                </div>
+                            </a>
+                        </div>
+                        <div class="col-lg-3 col-sm-6">
+                            <a class="portfolio-box" href="img/roti-gandum.jpg" title="Roti Tawar Gandum: Rp22.000">
+                                <img class="img-fluid" src="img/roti-gandum.jpg" alt="Roti Tawar Gandum" loading="lazy" />
+                                <div class="portfolio-box-caption">
+                                    <div class="project-name">Roti Tawar Gandum</div>
+                                    <div class="project-price">Rp22.000</div>
+                                    <div class="product-note">Tinggi serat, cocok untuk sarapan.</div>
+                                </div>
+                            </a>
+                        </div>
+                        <div class="col-lg-3 col-sm-6">
+                            <a class="portfolio-box" href="img/burnt-cheesecake.jpg" title="Burnt Cheesecake: Rp25.000">
+                                <img class="img-fluid" src="img/burnt-cheesecake.jpg" alt="Burnt Cheesecake" loading="lazy" />
+                                <div class="portfolio-box-caption">
+                                    <div class="project-name">Burnt Cheesecake</div>
+                                    <div class="project-price">Rp25.000</div>
+                                    <div class="product-note">Lembut dengan keju gurih.</div>
+                                </div>
+                            </a>
+                        </div>
+                        <div class="col-lg-3 col-sm-6">
+                            <a class="portfolio-box" href="img/cinnamon-roll.jpg" title="Cinnamon Roll: Rp14.000">
+                                <img class="img-fluid" src="img/cinnamon-roll.jpg" alt="Cinnamon Roll" loading="lazy" />
+                                <div class="portfolio-box-caption">
+                                    <div class="project-name">Cinnamon Roll</div>
+                                    <div class="project-price">Rp14.000</div>
+                                    <div class="product-note">Gulungan kayu manis dengan glasir manis.</div>
+                                </div>
+                            </a>
+                        </div>
+                        <div class="col-lg-3 col-sm-6">
+                            <a class="portfolio-box" href="img/cheese-garlic-bread.jpg" title="Cheese Garlic Bread: Rp8.000">
+                                <img class="img-fluid" src="img/cheese-garlic-bread.jpg" alt="Cheese Garlic Bread" loading="lazy" />
+                                <div class="portfolio-box-caption">
+                                    <div class="project-name">Cheese Garlic Bread</div>
+                                    <div class="project-price">Rp8.000</div>
+                                    <div class="product-note">Camilan gurih, favorit anak sekolah.</div>
+                                </div>
+                            </a>
+                        </div>
+                        <div class="col-lg-3 col-sm-6">
+                            <a class="portfolio-box" href="img/chocolate-cake.jpg" title="Chocolate Cake: Rp20.000">
+                                <img class="img-fluid" src="img/chocolate-cake.jpg" alt="Chocolate Cake" loading="lazy" />
+                                <div class="portfolio-box-caption">
+                                    <div class="project-name">Chocolate Cake</div>
+                                    <div class="project-price">Rp20.000</div>
+                                    <div class="product-note">Lembut, wangi cokelat asli.</div>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer-->
+        <footer class="bg-green py-5" id="kontak">
+            <div class="container px-4 px-lg-5">
+                <div class="row gx-4 gx-lg-5 gy-4">
+                    <div class="col-md-4">
+                        <h3 class="h5 text-white">Roti Pagi</h3>
+                        <p class="mb-0">Toko roti dan kue yang dipanggang setiap pagi.</p>
+                    </div>
+                    <div class="col-md-4">
+                        <h3 class="h5 text-white">Alamat</h3>
+                        <p class="mb-0"><i class="bi-geo-alt me-2"></i>Sowol-ro, Yongsan<br />Seoul, Korea Selatan</p>
+                    </div>
+                    <div class="col-md-4">
+                        <h3 class="h5 text-white">Kontak &amp; Media Sosial</h3>
+                        <p class="mb-2"><i class="bi-whatsapp me-2"></i><a href="https://wa.me/6281234567890">0812-3456-7890</a><br />
+                            <i class="bi-envelope me-2"></i><a href="mailto:byunbaekhyun@rotipagi.id">byunbaekhyun@rotipagi.id</a></p>
+                        <div class="social">
+                            <a href="https://instagram.com/rotipagi" target="_blank" rel="noopener" aria-label="Instagram Roti Pagi"><i class="bi-instagram"></i></a>
+                            <a href="https://wa.me/6281234567890" target="_blank" rel="noopener" aria-label="WhatsApp Roti Pagi"><i class="bi-whatsapp"></i></a>
+                            <a href="https://facebook.com/rotipagi" target="_blank" rel="noopener" aria-label="Facebook Roti Pagi"><i class="bi-facebook"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <hr class="footer-line my-4" />
+                <div class="small text-center">&copy; 2026 Roti Pagi.</div>
+            </div>
+        </footer>
+
+        <!-- Bootstrap core JS-->
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
+        <!-- SimpleLightbox plugin JS-->
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/SimpleLightbox/2.1.0/simpleLightbox.min.js"></script>
+        <!-- Core theme JS + formulir Roti Pagi-->
+        <script src="js/scripts.js"></script>
+    </body>
+</html>

@@ -1,0 +1,120 @@
+/* ====== Kustomisasi Roti Pagi di atas template Creative ======
+   File ini dimuat setelah css/styles.css (bawaan template, tidak diubah).
+   Hijau tua #1E4D3A | Pink #C73A72 | Mint #CDEBD8 | Putih pink #FFF7FA          */
+:root {
+  --green: #1E4D3A;
+  --pink: #C73A72;
+  --pink-dark: #A62C5C;
+  --mint: #CDEBD8;
+  --blush: #FFF7FA;
+  --rasio-foto: 4 / 3;   /* satu rasio untuk SEMUA foto produk dan hampers; ubah di sini kalau mau, misal 1 / 1 */
+  --bs-primary: #C73A72;
+  --bs-primary-rgb: 199, 58, 114;
+  --bs-link-color: #C73A72;
+  --bs-body-color: #1E4D3A;
+  --bs-body-bg: #FFF7FA;
+  --bs-body-font-family: 'Poppins', system-ui, sans-serif;
+}
+html { scroll-behavior: smooth; }
+section[id], header[id] { scroll-margin-top: 72px; }
+
+/* ---- Font: Poppins untuk teks, Fraunces untuk judul ---- */
+h1, h2, h3, h4, h5, h6, .h1, .h2, .h3, .h4, .h5, .h6 { font-family: 'Fraunces', Georgia, serif; font-weight: 800; }
+#mainNav .navbar-brand { font-family: 'Fraunces', Georgia, serif; font-weight: 800; }
+#mainNav .navbar-nav .nav-item .nav-link, .btn, .btn-xl,
+#portfolio .container-fluid .portfolio-box .portfolio-box-caption .project-category { font-family: 'Poppins', system-ui, sans-serif; }
+
+/* ---- Tombol, divider, warna utama ---- */
+.btn-primary { --bs-btn-bg: var(--pink); --bs-btn-border-color: var(--pink); --bs-btn-hover-bg: var(--pink-dark);
+  --bs-btn-hover-border-color: var(--pink-dark); --bs-btn-active-bg: var(--pink-dark); --bs-btn-active-border-color: var(--pink-dark); }
+.btn-light { --bs-btn-bg: var(--mint); --bs-btn-border-color: var(--mint); --bs-btn-color: var(--green);
+  --bs-btn-hover-bg: #B5DEC5; --bs-btn-hover-border-color: #B5DEC5; --bs-btn-hover-color: var(--green); }
+hr.divider { background-color: var(--pink); }
+hr.divider-light { background-color: var(--mint); }
+.text-muted { color: #4d6b5d !important; }
+.bg-mint { background-color: var(--mint); }
+.bg-green { background-color: var(--green); color: #E4F2E9; }
+
+/* ---- Navbar ---- */
+#mainNav { background-color: var(--blush); }
+#mainNav .navbar-brand { color: var(--pink); font-size: 1.5rem; display: flex; align-items: center; gap: 12px; }
+#mainNav .navbar-brand:hover { color: var(--pink-dark); }
+#mainNav .logo-img { height: 44px; width: auto; display: block; }
+#mainNav .navbar-nav .nav-item .nav-link { color: var(--green); }
+#mainNav .navbar-nav .nav-item .nav-link:hover,
+#mainNav .navbar-nav .nav-item .nav-link:active { color: var(--pink); }
+#mainNav .navbar-nav .nav-item .nav-link.active { color: var(--pink) !important; }
+#mainNav .dropdown-menu { border: 0; background: var(--blush); box-shadow: 0 8px 24px rgba(30,77,58,.18); }
+#mainNav .dropdown-item { color: var(--green); font-weight: 500; }
+#mainNav .dropdown-item:hover, #mainNav .dropdown-item:focus,
+#mainNav .dropdown-item.active { background: var(--mint); color: var(--green); }
+@media (min-width: 992px) {
+  #mainNav { background-color: transparent; }
+  #mainNav .navbar-brand, #mainNav .navbar-brand:hover { color: #fff; }
+  #mainNav .navbar-nav .nav-item .nav-link { color: rgba(255,255,255,.85); }
+  #mainNav .navbar-nav .nav-item .nav-link:hover { color: #fff; }
+  #mainNav:not(.navbar-shrink) .navbar-nav .nav-item .nav-link.active { color: var(--mint) !important; }
+  #mainNav.navbar-shrink { background-color: var(--blush); }
+  #mainNav.navbar-shrink .navbar-brand { color: var(--pink); }
+  #mainNav.navbar-shrink .navbar-brand:hover { color: var(--pink-dark); }
+  #mainNav.navbar-shrink .navbar-nav .nav-item .nav-link { color: var(--green); }
+  #mainNav.navbar-shrink .navbar-nav .nav-item .nav-link:hover { color: var(--pink); }
+}
+
+/* ---- Jumbotron: foto latar sendiri (img/jumbotron-bg.jpg) ---- */
+header.masthead {
+  background: linear-gradient(rgba(212,198,121,.498), rgba(116,106,64,.78)), url("../img/jumbotron-bg.jpg");
+  background-color: var(--green);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+/* ---- Tentang Kami: kartu info ---- */
+.info-card { background: #fff; border-radius: .75rem; padding: 1.5rem; height: 100%; border: 1px solid rgba(30,77,58,.1); text-align: left; }
+.info-card i { font-size: 1.8rem; color: var(--pink); }
+.hours td { padding: .15rem 1.25rem .15rem 0; }
+
+/* ---- Tentang Kami: peta ---- */
+.map-wrap { border-radius: .75rem; overflow: hidden; border: 1px solid rgba(30,77,58,.15); height: 100%; min-height: 320px; }
+.map-wrap iframe { width: 100%; height: 100%; min-height: 320px; border: 0; display: block; }
+
+/* ---- Formulir ---- */
+.form-card { background: var(--blush); border-radius: .75rem; padding: 2rem; box-shadow: 0 10px 30px rgba(30,77,58,.12); }
+.form-label { font-weight: 600; }
+.form-control:focus, .form-select:focus, .form-check-input:focus { border-color: var(--pink); box-shadow: 0 0 0 .2rem rgba(199,58,114,.2); }
+.form-check-input:checked { background-color: var(--pink); border-color: var(--pink); }
+.form-status { display: none; }
+
+/* ---- Hampers ---- */
+.hamper { background: #fff; color: var(--green); border: 1px solid rgba(30,77,58,.12); border-radius: .75rem; padding: 2rem; height: 100%; display: flex; flex-direction: column; }
+.hamper.featured { border: 2px solid var(--pink); }
+.hamper .price { font-family: 'Fraunces', Georgia, serif; font-weight: 800; font-size: 1.9rem; color: var(--pink); }
+.hamper ul { padding-left: 1.1rem; flex-grow: 1; }
+.hamper { overflow: hidden; }
+.hamper-photo { position: relative; flex: none; width: calc(100% + 4rem); margin: -2rem -2rem 1.5rem; aspect-ratio: var(--rasio-foto); overflow: hidden; background: linear-gradient(135deg, var(--mint), #F7C8DA); }
+.hamper-photo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
+
+/* ---- Grid produk: nama dan harga selalu terlihat, hover jadi pink ---- */
+#portfolio .container-fluid .portfolio-box { overflow: hidden; aspect-ratio: var(--rasio-foto); background: linear-gradient(135deg, var(--mint), #F7C8DA); }
+#portfolio .container-fluid .portfolio-box .img-fluid { width: 100%; height: 100%; object-fit: cover; display: block; }
+#portfolio .container-fluid .portfolio-box .portfolio-box-caption {
+  opacity: 1; align-items: flex-start; justify-content: flex-end; padding: 1rem 1.25rem; text-align: left;
+  background: linear-gradient(transparent 35%, rgba(30,77,58,.9)); transition: background .25s ease;
+}
+#portfolio .container-fluid .portfolio-box .portfolio-box-caption .project-name { font-family: 'Fraunces', Georgia, serif; font-weight: 800; }
+#portfolio .container-fluid .portfolio-box .portfolio-box-caption .project-price { color: var(--mint); font-weight: 700; }
+#portfolio .container-fluid .portfolio-box:hover .portfolio-box-caption { opacity: 1; background: rgba(199,58,114,.9); }
+#portfolio .container-fluid .portfolio-box:hover .portfolio-box-caption .project-price { color: #fff; }
+#portfolio .container-fluid .portfolio-box .portfolio-box-caption .product-note { max-height: 0; overflow: hidden; opacity: 0; font-size: .9rem; transition: max-height .25s, opacity .25s; }
+#portfolio .container-fluid .portfolio-box:hover .portfolio-box-caption .product-note,
+#portfolio .container-fluid .portfolio-box:focus .portfolio-box-caption .product-note { max-height: 4rem; opacity: 1; }
+
+/* ---- Footer ---- */
+footer a { color: var(--mint); text-decoration: none; }
+footer a:hover { color: #fff; text-decoration: underline; }
+footer .footer-line { border-color: rgba(205,235,216,.3); opacity: 1; }
+.social a { display: inline-grid; place-items: center; width: 42px; height: 42px; border-radius: 50%; background: rgba(205,235,216,.15); margin-right: .4rem; font-size: 1.15rem; }
+.social a:hover { background: var(--mint); color: var(--green); text-decoration: none; }
+
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; } }
