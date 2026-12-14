@@ -1,6 +1,4 @@
-/* ====== Kustomisasi Roti Pagi di atas template Creative ======
-   File ini dimuat setelah css/styles.css (bawaan template, tidak diubah).
-   Hijau tua #1E4D3A | Pink #C73A72 | Mint #CDEBD8 | Putih pink #FFF7FA          */
+
 :root {
   --green: #1E4D3A;
   --pink: #C73A72;
@@ -61,7 +59,7 @@ hr.divider-light { background-color: var(--mint); }
   #mainNav.navbar-shrink .navbar-nav .nav-item .nav-link:hover { color: var(--pink); }
 }
 
-/* ---- Jumbotron: foto latar sendiri (img/jumbotron-bg.jpg) ---- */
+/* ---- Jumbotron ---- */
 header.masthead {
   background: linear-gradient(rgba(212,198,121,.498), rgba(116,106,64,.78)), url("../assets/img/jumbotron-bg.jpg");
   background-color: var(--green);
